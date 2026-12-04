@@ -42,6 +42,7 @@ Lower-tier events (such as FIP Rise, FIP Promises, and national or exhibition ev
 | `p2`            |✅     |✅     |✅     |✅     |
 | `finals`        |✅     |✅     |✅     |✅     |
 | `fip_platinum`  |✅     |✅     |✅     |✅     |
+| `fip_finals`    |✅     |✅     |✅     |✅     |
 | `fip_gold`      |✅     |❌     |❌     |❌     |
 | `fip_silver`    |✅     |❌     |❌     |❌     |
 | `fip_other`*    |✅     |❓     |❓     |❓     |
