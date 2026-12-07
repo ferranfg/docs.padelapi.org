@@ -40,15 +40,15 @@ Lower-tier events (such as FIP Rise, FIP Promises, and national or exhibition ev
 | `major`         |✅     |✅     |✅     |✅     |
 | `p1`            |✅     |✅     |✅     |✅     |
 | `p2`            |✅     |✅     |✅     |✅     |
-| `finals`        |✅     |✅     |✅     |✅     |
+| `finals`        |✅     |—      |✅     |✅     |
 | `fip_platinum`  |✅     |✅     |✅     |✅     |
 | `fip_gold`      |✅     |❌     |❌     |❌     |
 | `fip_silver`    |✅     |❌     |❌     |❌     |
 | `fip_bronze`    |✅     |❌     |❌     |❌     |
-| `fip_finals`    |✅     |✅     |✅     |✅     |
+| `fip_finals`    |✅     |—      |✅     |✅     |
 | `fip_other`*    |✅     |❓     |❓     |❓     |
 
-*Other tournaments may include manually curated individual FIP events of particular relevance, such as the FIP World Cup Pairs and the FIP World Cup.
+*Other tournaments may include manually curated individual FIP events of particular relevance, such as the FIP World Cup Pairs and the FIP World Cup. Availability of Qualy, Live and Stats depends on each event.
 
 ### World Padel Tour
 
@@ -56,10 +56,10 @@ The World Padel Tour (WPT) was the leading professional circuit until 2023. We p
 
 | Level           | Score | Qualy | Live  | Stats |
 |-----------------|-------|-------|-------|-------|
-| `wpt_master`    |✅     |❌     |❌     |❌     |
-| `wpt_1000`      |✅     |❌     |❌     |❌     |
-| `wpt_500`       |✅     |❌     |❌     |❌     |
-| `wpt_final`     |✅     |❌     |❌     |❌     |
+| `wpt_master`    |✅     |❌     |—      |❌     |
+| `wpt_1000`      |✅     |❌     |—      |❌     |
+| `wpt_500`       |✅     |❌     |—      |❌     |
+| `wpt_final`     |✅     |❌     |—      |❌     |
 
 ### Padel Pro Tour
 
@@ -67,11 +67,11 @@ The Padel Pro Tour (PPT) was the main professional circuit in Spain and the pred
 
 | Level               | Score | Qualy | Live  | Stats |
 |---------------------|-------|-------|-------|-------|
-| `ppt_master`        |✅     |❌     |❌     |❌     |
-| `ppt_international`  |✅     |❌     |❌     |❌     |
-| `ppt_final`         |✅     |❌     |❌     |❌     |
-| `ppt_promotional`   |✅     |❌     |❌     |❌     |
-| `ppt_other`         |✅     |❌     |❌     |❌     |
+| `ppt_master`        |✅     |❌     |—      |❌     |
+| `ppt_international` |✅     |❌     |—      |❌     |
+| `ppt_promotional`   |✅     |❌     |—      |❌     |
+| `ppt_final`         |✅     |❌     |—      |❌     |
+| `ppt_other`         |✅     |❌     |—      |❌     |
 
 ### Historical Coverage
 
