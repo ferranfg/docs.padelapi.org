@@ -45,6 +45,7 @@ Lower-tier events (such as FIP Rise, FIP Promises, and national or exhibition ev
 | `fip_finals`    |✅     |✅     |✅     |✅     |
 | `fip_gold`      |✅     |❌     |❌     |❌     |
 | `fip_silver`    |✅     |❌     |❌     |❌     |
+| `fip_bronze`    |✅     |❌     |❌     |❌     |
 | `fip_other`*    |✅     |❓     |❓     |❓     |
 
 *Other tournaments may include manually curated individual FIP events of particular relevance, such as the FIP World Cup Pairs and the FIP World Cup.
