@@ -304,7 +304,7 @@ The `match.*` events above cover the **main draw only**. Every other draw has th
 | `match.*.updated` | Any field of a match in that draw changes. |
 | `match.*.deleted` | A match in that draw is removed. |
 
-`*` stands for one of three draws: `qualy`, the qualification draw of a regular tournament, and `group` and `placement`, the group stage and the placement ties of a [team tournament](/guides/team-tournaments). That makes twelve events in total, and you subscribe with the full name of each one: `match.qualy.updated`, `match.group.updated`, `match.placement.created` and so on. `*` is a placeholder in this table, not a wildcard you can register.
+`*` stands for one of three draws: `qualy`, the qualification draw of a regular tournament, `placement`, the third place match and the placement ties of a [team tournament](/guides/team-tournaments), and `group`, the group stage of a team tournament. That makes twelve events in total, and you subscribe with the full name of each one: `match.qualy.updated`, `match.group.updated`, `match.placement.created` and so on. `*` is a placeholder in this table, not a wildcard you can register.
 
 ---
 
