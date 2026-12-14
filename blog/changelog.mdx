@@ -4,6 +4,21 @@ description: "Stay up-to-date with Padel API releases, new features, bug fixes, 
 rss: true
 ---
 
+<Update label="November 2026" description="Earnings Ranking, Tournament Stats & Player Audience">
+  - **New:** `type=earnings` on the [rankings endpoint](/api-reference/ranking/list-rankings): prize money won in the current season, in euros, published every week. Details in the [Padel Rankings](/guides/padel-rankings) guide
+  - **New:** Ranking filters and comparisons: `after_date` to measure movement over any period, `min_age`, `max_age` and `min_matches` filters, `rated_matches` on each entry, and `gap_type` with `gap_ranking` and `ranking_gap` to compare each player's position against another ranking
+  - **New:** `/tournaments/{id}/stats` with matches, sets, games, three-setters, tie-breaks, retirements, bagels, duration and standout matches of a tournament (Pro plan)
+  - **New:** `/tournaments/{id}/players` with the entry list of a tournament, available a week before it starts, with each player's official ranking and points
+  - **New:** `/players/{id}/audience` with the [Padel Fan Index](/guides/padel-fan-index) of a player: popularity, `fan_reach` and trend, with `after_date` and `before_date` (Business plan)
+  - **New:** `/me` with the plan and quota usage of the account
+  - **New:** `tournament_id`, `category`, `round`, `draw` and `level` filters on the live endpoint
+  - **New:** `level` filter on the matches endpoint and `watchability` sorting on tournament matches
+  - **New:** `rival_id` filter on player matches and `points` sorting on pairs
+  - **Breaking:** The `court` filter and `sort_by=round` were removed from the matches endpoint
+  - **Docs:** Added the [Padel Rankings](/guides/padel-rankings) and [Padel Scouting and Sponsorship](/guides/padel-scouting-and-sponsorship) guides, and tournament stats in the [Padel Statistics](/guides/padel-statistics) guide
+  - **Docs:** Published [Built with Padel API #2](/blog/20261130-built-with-padel-api-2-r-padel-studypadel-and-more)
+</Update>
+
 <Update label="October 2026" description="Rivals, Agent Authentication & New Filters">
   - **New:** Player and pair rivals: [`/players/{id}/rivals`](/api-reference/player/show-player-rivals) and [`/pairs/{player1}-{player2}/rivals`](/api-reference/pair/show-pair-rivals) return the opponents they have faced most, with the record, finals and titles against each, across their whole history and with the same filters as the stats endpoints (Pro plan). Details in the [October newsletter](/blog/20261030-whats-new-in-padel-api-oct-2026-rivals-qualifying-draws-and-player-form)
   - **New:** [Agent authentication](/guides/agent-authentication): an AI agent can now obtain an API token through the same OAuth flow as the MCP server, and the padelapi.org home has a button to copy the agent setup prompt
