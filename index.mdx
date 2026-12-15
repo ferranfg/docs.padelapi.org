@@ -33,7 +33,7 @@ Feature availability varies by tournament level. Refer to the tables below for t
 
 Lower-tier events (such as FIP Rise, FIP Promises, and national or exhibition events) may have incomplete or inconsistent data at the source, so we cannot guarantee the same quality.
 
-![Padel API](https://raw.githubusercontent.com/ferranfg/docs.padelapi.org/refs/heads/master/images/padelapi-padelfip-2.jpeg)
+![Padel API](https://raw.githubusercontent.com/ferranfg/docs.padelapi.org/refs/heads/master/images/padelapi-padelfip-3.jpg)
 
 | Level           | Score | Qualy | Live  | Stats |
 |-----------------|-------|-------|-------|-------|
