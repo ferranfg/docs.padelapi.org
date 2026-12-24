@@ -161,7 +161,7 @@ curl 'https://padelapi.org/api/players/65/rankings?type=elo&after_date=2026-01-0
   -H 'Authorization: Bearer YOUR_API_TOKEN'
 ```
 
-Combined with historical results (complete draws from 2023, finals going back to 2006), that is enough to rebuild the state of the field on any past date and backtest a strategy against what was known at the time.
+Combined with historical results (complete draws, plus finals going back to 2006), that is enough to rebuild the state of the field on any past date and backtest a strategy against what was known at the time.
 
 <Tip>
   Results and draws use stable numeric IDs across seasons and competitions, with redirects when two records turn out to be the same player or tournament. A training set built on IDs does not break when a name changes. See [data synchronization](/guides/data-synchronization).
@@ -263,7 +263,7 @@ A prediction site publishing previews for every match usually fits in **Pro**. M
     You can compare them with odds. A probability converts to fair decimal odds as `100 / probability`, without any margin. Whether the gap between that and a market price is an edge is a question the model alone cannot answer: it does not see injuries, conditions or team news.
   </Accordion>
   <Accordion title="How far back does the data go?">
-    Complete draws from 2018 onwards, and finals from 2006. Ratings are built over every match since 2023, so every player active since then has one.
+    Finals go back to 2006, and complete draws are available for the seasons listed in the [historical coverage](/#historical-coverage). Ratings are built over every match since 2023, so every player active since then has one.
   </Accordion>
   <Accordion title="Does it cover women's padel?">
     Yes. Ratings, probabilities, head to head, form and stats are computed the same way for both categories.
