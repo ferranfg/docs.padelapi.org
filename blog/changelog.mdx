@@ -4,6 +4,22 @@ description: "Stay up-to-date with Padel API releases, new features, bug fixes, 
 rss: true
 ---
 
+<Update label="December 2026" description="FIP Bronze, Complete Draws since 2018 & 2027 Calendar">
+  - **New:** FIP Bronze is now one more [level](/#tournaments-coverage), `fip_bronze`, with every tournament of 2025 and 2026 and the 2027 calendar. Details in the [December newsletter](/blog/20261215-whats-new-in-padel-api-dec-2026-fip-bronze-backfill-since-2018-and-more)
+  - **New:** `fip_finals` level for the FIP Finals
+  - **New:** [Complete draws from 2018 onwards](/#historical-coverage): full main draws of the World Padel Tour from 2018 to 2022 and its women's draws of 2023, plus FIP Gold 2023 to 2025 and FIP Silver 2025. If you keep a local copy, re-fetch those seasons, as `updated_after` does not pick up all of these changes
+  - **New:** The third place match of a tournament is available as a `placement` draw, returned with `draw=placement` or `draw=all`
+  - **New:** The `year` filter on the seasons endpoint accepts the following year, to query a season as soon as its calendar is in
+  - Player and pair stats now count matches, sets and games since 2018 instead of 2023
+  - [Schedule estimates](/guides/match-schedule-estimates) now cover every tournament level, with match durations adjusted to the tier
+  - The starting [Elo rating](/guides/padel-elo-rating) of a new player now depends on the level of their first tournament
+  - Corrected results, pairs and duplicated players across past seasons
+  - Terms updated to state explicitly that the metrics, ratings and models you calculate from the data are yours to publish and monetize
+  - **MCP:** AI clients can now list the Padel Analyst tools before signing in; calling them still requires an account
+  - **MCP:** Fixed an internal error on the match and ranking listing tools when they received an invalid ID
+  - **Docs:** Updated the [Best Padel Player](/guides/best-padel-player) guide with the 2026 season: titles, Majors, win rate and Elo
+</Update>
+
 <Update label="November 2026" description="Earnings Ranking, Tournament Stats & Player Audience">
   - **New:** `type=earnings` on the [rankings endpoint](/api-reference/ranking/list-rankings): prize money won in the current season, in euros, published every week. Details in the [Padel Rankings](/guides/padel-rankings) guide
   - **New:** Ranking filters and comparisons: `after_date` to measure movement over any period, `min_age`, `max_age` and `min_matches` filters, `rated_matches` on each entry, and `gap_type` with `gap_ranking` and `ranking_gap` to compare each player's position against another ranking
